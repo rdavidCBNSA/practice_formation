@@ -13,4 +13,5 @@ Imports:
     here,
     utils
 Depends: 
-    ggplot2
+    ggplot2,
+    ggthemes
