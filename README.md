@@ -50,7 +50,7 @@ To install this compendium:
 - Open [Positron](https://positron.posit.co/) and create a 
   **New Folder from Git** to clone your fork.
 
-pizza hub dev
+pizza hub dev lockmain
 
 ## Usage
 
