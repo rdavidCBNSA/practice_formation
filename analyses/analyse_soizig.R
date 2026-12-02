@@ -30,13 +30,7 @@ nb_ecoregion2<-tab_all |>
   scale_fill_solarized('blue')+
   ylab(expression("Nombre d'écoregion"))+
   xlab("Ursid species")+
-  theme_solarized(light=TRUE)+
-  #theme_classic()+
-  theme(axis.line = element_line(linewidth = 1), 
-        axis.text.x = element_text(size=16, angle = 45, hjust = 1), 
-        axis.text.y = element_text(size=16), axis.title.y =element_text(size=15),
-        axis.title.x =element_text(size=16),legend.position='none',
-        strip.text = element_text(size = 16))
+  theme_solarized(light=TRUE)
 )
 
 ggsave(count_ursid, filename=here::here("figure/count_ursid.png"),
