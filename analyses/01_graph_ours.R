@@ -42,4 +42,18 @@ barplot(
   las = 2,
 )
 
+tableau$nb_ecoregion <- forcats::fct_infreq(tableau$nb_ecoregion)
+
+ggplot(tableau, aes(x=reorder(tableau$sci_name, -tableau$nb_ecoregion), y=tableau$nb_ecoregion)) + 
+  geom_col(aes(color=sci_name, fill=sci_name))+
+  scale_colour_solarized('blue')+
+  scale_fill_solarized('blue')+
+  ylab(expression("Nombre d'écoregion"))+
+  xlab("Ursid species")+
+  theme_classic()+
+  theme(axis.line = element_line(linewidth = 1), 
+        axis.text.x = element_text(size=16, angle = 45, hjust = 1), 
+        axis.text.y = element_text(size=16), axis.title.y =element_text(size=15),
+        axis.title.x =element_text(size=16),legend.position='none',
+        strip.text = element_text(size = 16))
 
